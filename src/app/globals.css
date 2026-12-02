@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; --paper: #f7f6f2; --ink: #1d2925; --muted: #78807a; --green: #245c46; --line: #e7e8e1; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font-family: Arial, Helvetica, sans-serif; }
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+::selection { background: #d3e6d9; }
+.gallery-enter { animation: gallery-enter 420ms ease both; }
+.gallery-enter:nth-child(4n + 2) { animation-delay: 50ms; }
+.gallery-enter:nth-child(4n + 3) { animation-delay: 100ms; }
+.gallery-enter:nth-child(4n + 4) { animation-delay: 150ms; }
+@keyframes gallery-enter { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; } }
